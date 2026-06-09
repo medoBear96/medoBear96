@@ -6,24 +6,29 @@ This profile collects selected academic and personal engineering projects relate
 
 ## Selected projects
 
-- **SailCore** — embedded sailing telemetry and data logging system based on C++ firmware, GPS, IMU, ADC wind acquisition and SD-card logging.
-- **SaiLog** — Android BLE telemetry app for real-time sailing data visualization from an external tracker.
-- **Flywheel Inverted Pendulum** — bachelor's thesis project focused on stabilizing an inverted pendulum through electronic control of a flywheel.
-- **Quadcopter Drone** — named "SlightlyStable3" academic mechatronic project involving hardware assembly, sensors and embedded control logic.
+- [**SailCore**](https://github.com/medoBear96/SailCore) — embedded sailing telemetry and data logging system based on C++ firmware, GPS, IMU, ADC wind acquisition and SD-card logging.
+- [**SaiLog**](https://github.com/medoBear96/SaiLog) — Android BLE telemetry app for real-time sailing data visualization from an external tracker.
+- [**Flywheel Inverted Pendulum**](https://github.com/medoBear96/BachelorsThesis_flywheel_Inverted_Pendulum) — bachelor's thesis project focused on stabilizing an inverted pendulum through electronic control of a flywheel.
+- [**SlightlyStable3**](https://github.com/medoBear96/SlightlyStable3) — academic mechatronic project involving the construction and programming of a custom quadcopter platform.
 
 ## Current project (private)
-I'm working on a nautical instrument that really set a leap forward in Sailing IoT. 
-No code is published since I plan to use it for commercial purpose.
 
-The project it's vast and the main features comprend:
-- main display device, raspberry based. Contains sensor and connectivity modules like GPS, BLE, GPRS, WIFI. The display produce live data of the perfomance
-- perihpereal IoT sensor like wind sensor, boat speed wheel sensor
-- connected cameras for sails profile detection
-- connected android app for custom telemetry data
-- weather model download for route optimization
-- garmin smartwatch connection for crew performance and healt status monitoring
+I am currently working on a broader sailing IoT and onboard-performance system.
 
+The project is private because it may have future commercial use, but its goal is clear: build a modular sailing instrument ecosystem able to collect, process and display onboard data from sensors, connectivity modules, cameras, weather models and crew-related devices.
+
+The project is being developed in collaboration with [Asperastra](https://asperastra.org/), a Trieste-based laboratory, and my sailing team [Boomerang 3076](https://sites.google.com/view/boomerang3076) ([Instagram](https://www.instagram.com/boomerang_3076/)).
+
+Main planned areas include:
+
+- Raspberry Pi based main display device with GPS, BLE, GPRS and Wi-Fi connectivity;
+- live sailing performance visualization and telemetry display;
+- external IoT sensors such as wind sensors and boat-speed sensors;
+- connected cameras for sail-profile detection;
+- connected Android application for custom telemetry data;
+- weather model download and weather-aware route optimization;
+- Garmin smartwatch connection for crew performance and health-status monitoring.
 
 ## Main areas
 
-Embedded systems · C++ · Python · Android · BLE · sensor data · data logging · control systems · sailing and meteo instrumentation
+Embedded systems · C++ · Python · Android · BLE · sensor data · data logging · control systems · sailing and weather instrumentation
