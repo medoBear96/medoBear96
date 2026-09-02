@@ -7,13 +7,13 @@ This profile collects selected academic and personal engineering projects relate
 ## Selected projects
 
 - [**SailCore**](https://github.com/medoBear96/SailCore) — embedded sailing telemetry and data logging system based on C++ firmware, GPS, IMU, ADC wind acquisition and SD-card logging.
-- [**SaiLog**](https://github.com/medoBear96/SaiLog) — Android BLE telemetry app for real-time sailing data visualization from an external tracker.
+- [**SailLog**](https://github.com/medoBear96/SailLog) — Android BLE telemetry app for real-time sailing data visualization from an external tracker.
 - [**Flywheel Inverted Pendulum**](https://github.com/medoBear96/BachelorsThesis_flywheel_Inverted_Pendulum) — bachelor's thesis project focused on stabilizing an inverted pendulum through electronic control of a flywheel.
 - [**SlightlyStable3** (Drone)](https://github.com/medoBear96/SlightlyStable3) — academic mechatronic project involving the construction and programming of a custom quadcopter platform.
 
-## Current project (private)
+## Current project: SailOS (private)
 
-I am currently working on a broader sailing IoT and onboard-performance system.
+I am currently working on **SailOS**, a broader sailing IoT and onboard-performance system.
 
 The project is private because it may have future commercial use, but its goal is clear: build a modular sailing instrument ecosystem able to collect, process and display onboard data from sensors, connectivity modules, cameras, weather models and crew-related devices.
 
